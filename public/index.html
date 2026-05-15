@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>SlideAI Studio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<div class="bg-grid"></div>
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+<div class="blob blob3"></div>
+
+<div class="app">
+
+  <div class="left">
+
+    <div class="hero-badge">
+      AI PRESENTATION ENGINE
+    </div>
+
+    <h1>
+      Generate Chronicle-Level Presentations
+    </h1>
+
+    <p class="subtitle">
+      Create cinematic AI-generated presentation decks with visuals,
+      storytelling, infographics, and premium layouts.
+    </p>
+
+    <div class="card">
+
+      <div class="label">
+        Presentation Mode
+      </div>
+
+      <div class="mode-grid">
+
+        <button class="mode active" id="mode-formal"
+          onclick="selectMode('formal')">
+
+          <h3>Formal</h3>
+          <p>Academic + Technical decks</p>
+
+        </button>
+
+        <button class="mode" id="mode-educational"
+          onclick="selectMode('educational')">
+
+          <h3>Educational</h3>
+          <p>Storytelling + Visual slides</p>
+
+        </button>
+
+      </div>
+
+      <div class="label top-space">
+        Describe your topic
+      </div>
+
+      <textarea
+        id="prompt"
+        placeholder="AI-powered smart building optimization using occupancy detection and IoT sensors..."
+      ></textarea>
+
+      <div class="options">
+
+        <label>
+          <input type="checkbox" checked />
+          Cinematic visuals
+        </label>
+
+        <label>
+          <input type="checkbox" checked />
+          Infographic slides
+        </label>
+
+        <label>
+          <input type="checkbox" checked />
+          Premium layouts
+        </label>
+
+      </div>
+
+      <button class="generate-btn" onclick="generate()">
+        Generate Presentation
+      </button>
+
+      <div id="progress" class="progress hidden">
+
+        <div class="loader"></div>
+
+        <div class="steps">
+
+          <div class="step active" id="step1">
+            Understanding topic
+          </div>
+
+          <div class="step" id="step2">
+            Creating visual narrative
+          </div>
+
+          <div class="step" id="step3">
+            Generating layouts
+          </div>
+
+          <div class="step" id="step4">
+            Rendering premium slides
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="right">
+
+    <div class="preview">
+
+      <div class="hero-slide">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+          <span>AI GENERATED</span>
+
+          <h2>
+            Smart Building Optimization
+          </h2>
+
+        </div>
+
+      </div>
+
+      <div class="mini-grid">
+
+        <div class="mini"></div>
+        <div class="mini"></div>
+        <div class="mini"></div>
+        <div class="mini"></div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
